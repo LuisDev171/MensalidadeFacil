@@ -4,6 +4,12 @@ Sistema para cobrar mensalidades de academia, escola, aulas particulares, condom
 
 Feito em HTML, CSS e JavaScript puro (sem bibliotecas), instalável como app (PWA).
 
+## Como fica
+
+| Painel do mês | Pix copia e cola | Cobrar | Alunos |
+|:-:|:-:|:-:|:-:|
+| <img src="prints/1painel.jpg" width="200"> | <img src="prints/3pix.jpg" width="200"> | <img src="prints/4pagar.jpg" width="200"> | <img src="prints/6alunos.jpg" width="200"> |
+
 ## O que ele faz
 - **Painel do mês:** quanto foi recebido, quanto falta, quanto está atrasado e uma régua com os vencimentos de cada dia
 - **Cobrança no WhatsApp:** mensagem pronta com nome, valor, vencimento e o código Pix
